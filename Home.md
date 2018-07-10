@@ -1,1 +1,1 @@
-
+[Installation](https://github.com/alxchk/pupy/wiki/Installation-(Debian-9))
