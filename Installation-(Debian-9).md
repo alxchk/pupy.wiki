@@ -43,7 +43,7 @@ The script also will create symlinks to pupysh at `~/.local/bin`.
 
 ```
 git clone --recursive --depth 1 https://github.com/alxchk/pupy
-pupy/create-workspace.py pupyws
+cd pupy && ./create-workspace.py pupyws
 ```
 
 After sucessfull deployment pupy can be used in next ways:
