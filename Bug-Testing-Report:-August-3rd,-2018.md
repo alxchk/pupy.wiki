@@ -7,6 +7,8 @@ All testing was done on a Windows 7 SP1 x86 physical installation. It was not up
 
 Note that certain esoteric or advanced functionality may not have been tested. For instance, I did not have access to an actual network at the time of testing, so anything domain or cloud VPS related is untested.
 
+This page will be updated as time allows for further testing, preferably on multiple platforms.
+
 # Functionality:
 
 ✓ = working
