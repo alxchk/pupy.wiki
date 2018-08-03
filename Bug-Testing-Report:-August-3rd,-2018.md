@@ -8,7 +8,9 @@ All testing was done on a Windows 7 SP1 x86 physical installation. It was not up
 # Functionality:
 
 ✓ = working
+
 X = broken
+
 O = not tested
 
 # Launchers:
