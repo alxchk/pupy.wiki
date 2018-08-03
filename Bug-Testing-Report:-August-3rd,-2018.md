@@ -21,26 +21,26 @@ dnscnc | O
 
 # Commands:
 Functionality | Description | Status
-|---|---|
+|---|---|---|
 sessions | list/interact with established sessions | ✓
 jobs | Manage Jobs | O
 help | Show help | ✓
 exposed | list exposed objects/methods | O                                 
 python | Start the local python interpreter (for debugging purposes) | O  
 dnscnc | DNSCNC control | O                                               
-tag | Assign tag to current session                                
-exit | Exit Shell                                                   
-connect | Connect to the bind payload                                  
-run | Run a module on one or multiple clients                      
-logging | Show/set log level                                           
-config | Work with configuration file                                 
-gen       Generate payload                                             
-restart   Restart pupysh                                               
-listen    start/stop/show current listeners                            
+tag | Assign tag to current session | O                                
+exit | Exit Shell | ✓                                                   
+connect | Connect to the bind payload | ✓                                  
+run | Run a module on one or multiple clients | O                      
+logging | Show/set log level | O                                           
+config | Work with configuration file | O                                 
+gen | Generate payload | ✓                                             
+restart | Restart pupysh | O                                               
+listen | start/stop/show current listeners | ✓- (docs unclear)                            
 
 { MODULES }
 CATEGORY  NAME               HELP                                                                                                                           
-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 admin     shares             List Local And Remote Shared Folder And Permission                                                                             
 admin     getpid             List Process Information                                                                                                       
 admin     psh                Load/Execute Powershell Scripts                                                                                                
