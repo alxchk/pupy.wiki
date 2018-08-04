@@ -3,7 +3,7 @@ This is a page for documenting pupy's functionality, as well as what is currentl
 
 All testing was done on a Windows 7 SP1 x86 physical installation. It was not updated at the time of testing, and was a fresh install.
 
-"Working" is defined as being able to execute successfully and/or retrieve data without errors, (cosmetic errors are OK).
+"Working" is defined as being able to execute successfully and/or retrieve data without errors, (cosmetic errors are OK). Note that some more subtle errors may not have been detected.
 
 Note that certain esoteric or advanced functionality may not have been tested. For instance, I did not have access to an actual network at the time of testing, so anything domain or cloud VPS related is untested.
 
@@ -54,8 +54,8 @@ admin | ssh | Ssh Client | O
 admin | rfs | Mount Remote Fs As Fuse Fs To Mountpoint | O 
 admin | smbspider | Walk Through A Smb Directory And Recursively Search A String Into Files | O 
 admin | shell_exec | Execute Shell Commands On A Remote System | ✓
-admin | alive | Request To Send Keepalive Packets On Rpyc Level | O
-admin | rdesktop | Start A Remote Desktop Session Using A Browser Websocket Client | O
+admin | alive | Request To Send Keepalive Packets On Rpyc Level | ✓
+admin | rdesktop | Start A Remote Desktop Session Using A Browser Websocket Client | X (connection reset with docker published port)
 admin | cp | Copy File Or Directory | ✓
 admin | interactive_shell | Open An Interactive Command Shell With A Nice Tty | ✓ 
 admin | rm | Remove A File Or A Directory | ✓
