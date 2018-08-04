@@ -42,14 +42,14 @@ logging | Show/set log level | ✓
 config | Work with configuration file | O                                 
 gen | Generate payload | ✓                                             
 restart | Restart pupysh | ✓                                               
-listen | start/stop/show current listeners | ✓- (docs unclear)                            
+listen | start/stop/show current listeners | ✓- (syntax? docs unclear)                            
 
 # Modules
 Category | Command | Description | Status
 |---|---|---|---|
 admin | shares | List Local And Remote Shared Folder And Permission | ✓
 admin | getpid | List Process Information | ✓
-admin | psh | Load/Execute Powershell Scripts | O
+admin | psh | Load/Execute Powershell Scripts | O (docs unclear)
 admin | ssh | Ssh Client | O
 admin | rfs | Mount Remote Fs As Fuse Fs To Mountpoint | O 
 admin | smbspider | Walk Through A Smb Directory And Recursively Search A String Into Files | O 
