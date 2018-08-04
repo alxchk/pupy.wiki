@@ -31,17 +31,17 @@ Functionality | Description | Status
 sessions | list/interact with established sessions | ✓
 jobs | Manage Jobs | O
 help | Show help | ✓
-exposed | list exposed objects/methods | O                                 
-python | Start the local python interpreter (for debugging purposes) | O  
+exposed | list exposed objects/methods | ✓                                 
+python | Start the local python interpreter (for debugging purposes) | ✓  
 dnscnc | DNSCNC control | O                                               
-tag | Assign tag to current session | O                                
+tag | Assign tag to current session | ✓                                
 exit | Exit Shell | ✓                                                   
 connect | Connect to the bind payload | ✓                                  
-run | Run a module on one or multiple clients | O                      
-logging | Show/set log level | O                                           
+run | Run a module on one or multiple clients | ✓                      
+logging | Show/set log level | ✓                                           
 config | Work with configuration file | O                                 
 gen | Generate payload | ✓                                             
-restart | Restart pupysh | O                                               
+restart | Restart pupysh | ✓                                               
 listen | start/stop/show current listeners | ✓- (docs unclear)                            
 
 # Modules
