@@ -42,7 +42,7 @@ The script `pupy/create-workspace.py` will create virutalenv in selected folder 
 The script also will create symlinks to pupysh at `~/.local/bin`.
 
 ```
-git clone --recursive --depth 1 https://github.com/alxchk/pupy
+git clone --recursive https://github.com/alxchk/pupy
 cd pupy && ./create-workspace.py pupyws
 ```
 
